@@ -1,0 +1,4 @@
+.agy-codex-*/
+*.tmp
+*.log
+.DS_Store
